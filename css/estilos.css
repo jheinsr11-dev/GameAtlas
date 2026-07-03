@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+}
+
+.header {
+    background: #020617;
+    padding: 30px;
+    text-align: center;
+}
+
+.logo h1 {
+    color: #38bdf8;
+    font-size: 42px;
+}
+
+.logo p {
+    margin-top: 8px;
+    color: #cbd5e1;
+}
+
+.buscador {
+    margin-top: 20px;
+}
+
+.buscador input {
+    width: 60%;
+    max-width: 500px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+}
+
+.buscador button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #38bdf8;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.menu {
+    background: #0f172a;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+.contenido {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.hero {
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hero h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.boton {
+    background: #38bdf8;
+    color: #020617;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.seccion {
+    margin-bottom: 40px;
+}
+
+.seccion h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.grid-juegos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.tarjeta h3 {
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.tarjeta a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.articulo {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.articulo p {
+    color: #cbd5e1;
+    margin-top: 8px;
+}
+
+.footer {
+    background: #020617;
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
